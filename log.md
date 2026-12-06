@@ -1,3 +1,3 @@
-WIB: Sunday, 06 December 2026 20.03.10 UTC
-WITA: Sunday, 06 December 2026 21.03.10 UTC
-WIT: Sunday, 06 December 2026 22.03.10 UTC
+WIB: Monday, 07 December 2026 04.40.46 UTC
+WITA: Monday, 07 December 2026 05.40.46 UTC
+WIT: Monday, 07 December 2026 06.40.46 UTC
